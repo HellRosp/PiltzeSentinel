@@ -1,0 +1,6 @@
+{
+  "name": "Mushroom Foraging Weather Alerter",
+  "description": "Monitors weather conditions of the past 14 days and triggers alerts when thermal shock (rain + temperature drop) followed by consistent incubation warmth signals ideal conditions for Porcini growth.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
